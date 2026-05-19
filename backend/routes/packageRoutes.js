@@ -12,6 +12,7 @@ router.get("/", async (req, res) => {
       query.$or = [
         { title: { $regex: keyword, $options: "i" } },
         { destination: { $regex: keyword, $options: "i" } },
+        { description: { $regex: keyword, $options: "i" } },
       ];
     }
     if (maxPrice) {
